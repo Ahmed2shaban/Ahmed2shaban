@@ -1,62 +1,63 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D12,30:3B1D8F,65:6C4CF1,100:A855F7&height=240&section=header&text=Ahmed%20Shaban&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%F0%9F%92%BB%20Software%20Engineering%20Student%20%7C%20%F0%9F%93%B1%20Flutter%20Developer&descAlignY=60&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D12,30:3B1D8F,65:6C4CF1,100:A855F7&height=260&section=header&text=AHMED%20SHABAN&fontSize=68&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=%E2%9A%A1%20SOFTWARE%20ENGINEERING%20%7C%20FLUTTER%20DEVELOPER%20%E2%9A%A1&descAlignY=58&descSize=20" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2600&pause=900&color=A855F7&center=true&vCenter=true&width=640&height=44&lines=I+build+mobile+apps+with+Flutter+%F0%9F%93%B1;Dart+%E2%80%A2+Java+%E2%80%A2+C+%E2%80%A2+HTML+%E2%80%A2+CSS;Learning+something+new+every+day+%F0%9F%9A%80;Code.+Build.+Repeat.{%F0%9F%94%A5}" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2400&pause=800&color=A855F7&center=true&vCenter=true&width=720&height=48&lines=I+build+mobile+apps+with+Flutter;Dart+%E2%80%A2+Java+%E2%80%A2+C+%E2%80%A2+HTML+%E2%80%A2+CSS;Turning+ideas+into+real+apps;Code.+Build.+Repeat." alt="Typing SVG"/>
 
 <br/>
 
-<a href="https://github.com/Ahmed2shaban">
-  <img src="https://img.shields.io/badge/GitHub-Ahmed2shaban-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=Ahmed2shaban&label=Profile%20Views&color=A855F7&style=for-the-badge" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/Ahmed2shaban?label=Followers&style=for-the-badge&color=6C4CF1&logo=github" alt="Followers"/>
-<img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-A855F7?style=for-the-badge" alt="Status"/>
+<img src="https://komarev.com/ghpvc/?username=Ahmed2shaban&label=PROFILE%20VIEWS&color=A855F7&style=flat-square" alt="Profile views"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C4CF1,100:A855F7&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C4CF1,100:A855F7&height=4" width="100%"/>
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"/> About Me
+## ⚡ About Me
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="56%" valign="top">
 
-### 👋 Hey, I'm Ahmed!
+### 👋 Hey, I'm Ahmed Shaban
 
-🎓 **Software Engineering** student who loves turning ideas into real apps.
+🎓 **Software Engineering** student who loves turning ideas into real, working apps.
 
-📱 Currently deep into **Flutter & Dart**, building mobile apps task by task in my Flutter course.
+📱 Currently mastering **Flutter & Dart** — building mobile apps task by task, project by project.
 
-📚 Studying **Computer Architecture**, **Data Communication**, **Advanced Java**, **C**, and **Computer Graphics**.
+🧩 My focus: **clean code**, **reusable widgets**, **API integration**, and designs that actually look good.
 
-🌱 Every project teaches me something new — clean code, reusable widgets, and API integration are my thing.
+📚 Studying Computer Architecture, Data Communication, Advanced Java, C, and Computer Graphics.
 
-⚽ When I'm not coding, I'm watching football.
+🌱 Every project levels me up. Every bug teaches me something.
 
-💬 Ask me about **Flutter, Dart, and building e-commerce apps**.
+⚽ Off the keyboard, I'm watching football.
+
+> **"Code. Build. Repeat."**
 
 </td>
-<td width="42%" valign="top">
+<td width="44%" valign="top">
 
 ```dart
 class AhmedShaban {
+  final String name = 'Ahmed Shaban';
   final String role =
       'Software Engineering Student';
-  final List<String> stack = [
-    'Flutter', 'Dart',
-    'Java', 'C',
-    'HTML', 'CSS',
-  ];
-  final String currentFocus =
-      'Building mobile apps 📱';
-  final String motto =
+
+  final Map<String, String> stack = {
+    'Mobile': 'Flutter + Dart',
+    'Languages': 'Java, C',
+    'Web': 'HTML, CSS',
+    'Tools': 'Git, GitHub',
+  };
+
+  final String currentMission =
+      'Build apps people love 📱';
+
+  String get motto =>
       'Code. Build. Repeat. 🔥';
 
-  void sayHi() {
-    print('Thanks for visiting! ⭐');
-  }
+  void sayHi() =>
+      print('Thanks for visiting! ⭐');
 }
 ```
 
@@ -64,53 +65,47 @@ class AhmedShaban {
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:A855F7,100:6C4CF1&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:A855F7,100:6C4CF1&height=4" width="100%"/>
 
-## 🛠️ Languages & Tools
+## 🧠 Tech Arsenal
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,java,c,html,css,git,github,vscode,androidstudio&perline=5" alt="Skills"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
+| Technology | Level |
+|:-----------|:------|
+| **Flutter** | `████████████████████` Building full apps |
+| **Dart** | `██████████████████░░` Daily driver |
+| **Java** | `████████████████░░░░` Advanced coursework |
+| **C** | `██████████████░░░░░░` Systems & fundamentals |
+| **HTML / CSS** | `████████████████░░░░` Web layouts |
+| **Git & GitHub** | `██████████████████░░` Version control |
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C4CF1,100:A855F7&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C4CF1,100:A855F7&height=4" width="100%"/>
 
-## 📊 GitHub Stats
+## 📊 The Numbers
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ahmed2shaban&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D0D12&title_color=A855F7&icon_color=A855F7&text_color=FFFFFF&ring_color=A855F7" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmed2shaban&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D0D12&title_color=A855F7&text_color=FFFFFF" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Ahmed2shaban&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D0D12&title_color=A855F7&icon_color=A855F7&text_color=FFFFFF&ring_color=A855F7" height="185"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmed2shaban&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D0D12&title_color=A855F7&text_color=FFFFFF" height="185"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Ahmed2shaban&theme=tokyonight&hide_border=true&background=0D0D12&ring=A855F7&fire=FF6B35&currStreakLabel=A855F7&sideLabels=FFFFFF&dates=9D9DB3" height="180"/>
+<img src="https://streak-stats.demolab.com?user=Ahmed2shaban&theme=tokyonight&hide_border=true&background=0D0D12&ring=A855F7&fire=FF6B35&currStreakLabel=A855F7&sideLabels=FFFFFF&dates=9D9DB3" height="185"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ahmed2shaban&bg_color=0D0D12&color=A855F7&line=6C4CF1&point=FFFFFF&area=true&area_color=A855F7&hide_border=true&custom_title=Contribution%20Activity" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ahmed2shaban&bg_color=0D0D12&color=A855F7&line=6C4CF1&point=FFFFFF&area=true&area_color=A855F7&hide_border=true&custom_title=Contribution%20Activity" width="96%"/>
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Ahmed2shaban&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" width="95%"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Ahmed2shaban&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" width="96%"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:A855F7,100:6C4CF1&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:A855F7,100:6C4CF1&height=4" width="100%"/>
 
 ## 🚀 Featured Projects
 
@@ -134,16 +129,16 @@ class AhmedShaban {
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C4CF1,100:A855F7&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C4CF1,100:A855F7&height=4" width="100%"/>
 
 <div align="center">
 
-### 💜 Thanks for stopping by!
+### 💜 Thanks for stopping by — star a repo if you like what you see ⭐
 
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote"/>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,55:6C4CF1,100:0D0D12&height=120&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,55:6C4CF1,100:0D0D12&height=130&section=footer&animation=twinkling" width="100%"/>
 
 </div>
